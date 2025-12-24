@@ -323,7 +323,7 @@ with left:
 
     st.markdown('<div class="pv-label">Ollama Connection</div>', unsafe_allow_html=True)
     # For Streamlit Cloud, you must provide a reachable endpoint.
-    endpoint = st.text_input("Ollama /api/chat endpoint", value=st.secrets.get("OLLAMA_ENDPOINT", "http://localhost:11434/api/chat"))
+    endpoint = st.text_input("Ollama /api/chat endpoint", value=st.secrets.get("OLLAMA_ENDPOINT", "https://unspotlighted-tubercularly-shawnee.ngrok-free.dev/api/chat"))
     model = st.text_input("Model", value=st.secrets.get("OLLAMA_MODEL", "gemma3"))
 
     st.markdown(
